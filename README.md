@@ -1,5 +1,7 @@
 # MetaSwap
 
+**Live demo:** [Decentralized Exchange with Gasless Swaps | MetaSwap](https://metaswaplabs.duckdns.org/)
+
 An end-to-end, working recreation of the Uniswap web app's functionality and UX under its own brand:
 
 - **MetaSwap**: swap, limit, send, buy (devnet faucet), explore (tokens, pools, transactions, auctions,
