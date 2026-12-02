@@ -6,7 +6,7 @@ import { API_URL } from '@/config'
 import { t } from '@/i18n'
 import { LogoMark, Wordmark } from './Logo'
 
-const REPO = 'https://github.com/Ctrl-Joy/metaswap'
+const REPO = 'https://github.com/himanshuu804/metaswap'
 
 /** GitHub mark (lucide no longer ships brand icons). */
 function GithubMark({ size = 16 }: { size?: number }) {
