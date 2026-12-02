@@ -13,8 +13,8 @@ An end-to-end, working recreation of the Uniswap web app's functionality and UX 
 - **MetaChain**: the planned MetaSwap chain. Today this is the local **MetaChain Devnet** (Anvil,
   chainId 31337) plus an ecosystem/roadmap page.
 
-Everything runs locally against a devnet. There are no real funds and nothing is deployed to a
-public network.
+Everything runs against a devnet, either locally or on the hosted demo linked above. There are no
+real funds involved.
 
 ## Quick start (Windows, Git Bash or PowerShell)
 
